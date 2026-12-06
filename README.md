@@ -36,7 +36,7 @@ Publish the website in Localhost.
         <title>My web page</title>
         <link href="styles1.css" rel="stylesheet">
     </head>
-        <body align ="center" bgcolor="#F5F5DC">
+        <body align ="center">
             
             <nav>
                <a href="home1.html">HOME</a>
@@ -178,7 +178,7 @@ footer
         <title>My web page</title>
         <link href="styles2.css" rel="stylesheet">
     </head>
-        <body align ="center" bgcolor="#F5F5DC">
+        <body align ="center">
             
             <nav>
                <a href="home1.html">HOME</a>
@@ -314,13 +314,10 @@ footer
 5.admin.html
 <html>
     <head>
-        
-        <body>
             <link href="styles3.css" rel="stylesheet">
             <title>My web page3</title>
-
-            
-        
+    </head>
+    <body>
          <nav>
                <a href="home1.html">HOME</a>
                <a href="menu1.html">MENU</a>
@@ -363,10 +360,11 @@ footer
                     <p><b>"The dedicated team behind every flavor,experience and smile"</b></p>
                 </div>
               </div>
-        </body>
+        
         <footer>
                 &copy; Deepshika.S - 26008136 (All rights reserved)
-        </footer>     
+        </footer> 
+    </body>    
     </head>
 </html>
 
@@ -451,7 +449,6 @@ footer
 7.contact.html
 <html>
     <head>
-        <meta charset="UTF-8">
         <body>
             <link href="styles4.css" rel="stylesheet">
             <title>My web page4</title>
