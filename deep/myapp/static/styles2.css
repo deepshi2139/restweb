@@ -2,10 +2,7 @@ body
 {
 
     background-image: url("back.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
     background-position: center;
-    background-attachment: fixed;
     padding: 20px;
     font-family: Georgia, serif;
     text-align: center;
@@ -26,7 +23,6 @@ nav a
     color:white;
     margin: 30px;
     font-size: 18px;
-    text-decoration: none;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 
 }
@@ -40,6 +36,7 @@ nav a
 .menu-item
 {
     background-color: white;
+    display:flex;
     display: inline-block;
     width: 170px;
     margin: 20px;
@@ -49,11 +46,9 @@ nav a
     height: 380px;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: #FFF0DC;
-    vertical-align: top;
 
 }
 
-/* Food images */
 .menu-item img
 {
     width: 170px;
@@ -73,10 +68,9 @@ footer
     background-color: maroon;
     color: white;
     text-align: center;
-    padding: 15px;
-    margin-top: 20px;
     position:fixed;
     bottom:0;
+    height: 50px;
     width: 100%;
     left:0;
 }

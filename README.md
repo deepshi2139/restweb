@@ -1,5 +1,5 @@
 # Ex.05 Complex Problem: Restaurant Website
-## Date:27.11.2026
+## Date:05.12.2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -29,28 +29,27 @@ Publish the website in Localhost.
 
 ## PROGRAM:
 ```
-1.home.html
-<!DOCTYPE html>
+1.home.html program
+
 <html>
     <head>
-        <meta charset="UTF-8">
         <title>My web page</title>
-        <link href="style1.css" rel="stylesheet">
+        <link href="styles1.css" rel="stylesheet">
     </head>
         <body align ="center" bgcolor="#F5F5DC">
             
             <nav>
-               <a href="home.html">HOME</a>
-               <a href="menu.html">MENU</a>
-               <a href="admin.html">ADMIN</a>
-               <a href="contact.html">CONTACT</a>
+               <a href="home1.html">HOME</a>
+               <a href="menu1.html">MENU</a>
+               <a href="admin1.html">ADMIN</a>
+               <a href="contact1.html">CONTACT</a>
             </nav>
             
             <h1>SAKURA SPICE</h1>
         
         <div class="container">
              <div class="image">
-                 <img src="sakura.avif" alt="Sakura Spice" width="700" height="600" align="left">
+                 <img src="sakura.avif">
              </div>
 
             <div class="content">
@@ -58,8 +57,6 @@ Publish the website in Localhost.
             <h2>Indo-Japanese Fusion!</h2>
 
             <p><b>Welcome to our restaurant!
-                <br>
-                いらっしゃいませ (Irasshaimase)
             </b>
             </p>
 
@@ -76,10 +73,9 @@ Publish the website in Localhost.
                 Where India meets Japan!</b>
             </p>
             <p>
-                <b>インドと日本の味をひとつに
-                    <br>
+                
 
-Bringing the flavours of India and Japan together.</b>
+            Bringing the flavours of India and Japan together.</b>
             </p>
 
            </div>
@@ -91,14 +87,13 @@ Bringing the flavours of India and Japan together.</b>
                 &copy; Deepshika.S - 26008136 (All rights reserved)
             </footer>
 
-        </body>
-   
+    </body>
+  
 </html>
 
 2.style1.css
 body
 {
-    margin: 0;
     background-color:F5EBD7;
     padding: 20px;
     font-family: Georgia, serif;
@@ -120,7 +115,6 @@ nav a
     color:white;
     margin: 30px;
     font-size: 18px;
-    text-decoration: none;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     
    
@@ -144,12 +138,11 @@ h1
     font-family:'Courier New', Courier, monospace
 }
 .image {
-    width: 65%;
+    width: 75%;
 }
 .image img {
     width: 100%;
     height: 500px;
-    object-fit: cover;
     border-radius: 18px;
 }
 .content {
@@ -166,7 +159,6 @@ h2
 }
 .content p {
     font-size: 20px;
-    line-height: 1.8;
 }
 footer
 {
@@ -174,85 +166,82 @@ footer
     color: white;
     text-align: center;
     padding: 15px;
-    margin-top: 20px;
     position:fixed;
     bottom:0;
     width: 100%;
     left:0;
 }
-3.menu.html
-<!DOCTYPE html>
+
+3.menu.html 
 <html>
     <head>
-        <title>My web page2</title>
-        <link href="style2.css" rel="stylesheet">
+        <title>My web page</title>
+        <link href="styles2.css" rel="stylesheet">
     </head>
-    <body>
-        
-        <nav>
-               <a href="home.html">HOME</a>
-               <a href="menu.html">MENU</a>
-               <a href="admin.html">ADMIN</a>
-               <a href="contact.html">CONTACT</a>
+        <body align ="center" bgcolor="#F5F5DC">
+            
+            <nav>
+               <a href="home1.html">HOME</a>
+               <a href="menu1.html">MENU</a>
+               <a href="admin1.html">ADMIN</a>
+               <a href="contact1.html">CONTACT</a>
+            </nav>
 
-        </nav>
-        <div class="food">
+            <div class="food">
             <h1>MENU</h1>
             <div class="menu-item">
                 <img src="wasaabi.png" alt="Wasaabi">
                 <h2>Wasaabi chaat</h2>
                 <p>A delicious blend of spices and flavors.</p>
-                <p>Price:₹180</p>
+                <p>Price:180</p>
             </div>
             <div class="menu-item">
                 <img src="sushi.png" alt="Sushi">
                 <h2>Tandoori Sushi</h2>
                 <p>Fresh and flavorful Indo-Japanese delicacy.</p>
-                <p>Price:₹250</p>
+                <p>Price:250</p>
             </div>
             <div class="menu-item">
                 <img src="Ramen.png" alt="Ramen">
                 <h2>Curry Ramen</h2>
                 <p>A comforting bowl of Indo-Japanese noodles in broth.</p>
-                <p>Price:₹200</p>
+                <p>Price:200</p>
             </div>
             <div class="menu-item">
                 <img src="tempura.jpg" alt="Tempura">
                 <h2>Tempura Pakora</h2>
                 <p>Crispy and flavorful fusion of Japanese and Indian cuisine.</p> 
-                <p>Price:₹150</p> 
+                <p>Price:150</p> 
             </div>
             <div class="menu-item">
                 <img src="teriyaki.png" alt="Teriyaki">
                 <h2>Teriyaki paneer skewers</h2>
                 <p>A total flavor overload of Teriyaki and paneer.</p>
-                <p>Price:₹220</p>
+                <p>Price:220</p>
 
             </div> 
             <div class="menu-item">
                 <img src="curry1.png" alt="Curry">
                 <h2>Miso Butter Naan</h2>
                 <p>A delightful combination of miso paste and buttery naan.</p>
-                <p>Price:₹180</p>
-            </div>        
+                <p>Price:180</p>
+            </div>   
+
         
+
         <footer>
                 &copy; Deepshika.S - 26008136 (All rights reserved)
         </footer>
-
-        
-        
-    </body>
+       </body>
 </html>
+
+
 4.style2.css
 body
 {
 
     background-image: url("back.jpg");
-    background-size: cover;
-    background-repeat: no-repeat;
     background-position: center;
-    background-attachment: fixed;
     padding: 20px;
     font-family: Georgia, serif;
     text-align: center;
@@ -273,7 +262,6 @@ nav a
     color:white;
     margin: 30px;
     font-size: 18px;
-    text-decoration: none;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 
 }
@@ -296,11 +284,9 @@ nav a
     height: 380px;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: #FFF0DC;
-    vertical-align: top;
 
 }
 
-/* Food images */
 .menu-item img
 {
     width: 170px;
@@ -313,35 +299,33 @@ nav a
     color: maroon;
 }
 
-
-
 footer
 {
     background-color: maroon;
     color: white;
     text-align: center;
-    padding: 15px;
-    margin-top: 20px;
     position:fixed;
     bottom:0;
+    height: 50px;
     width: 100%;
     left:0;
 }
+
 5.admin.html
 <html>
     <head>
         
         <body>
-            <link href="style3.css" rel="stylesheet">
+            <link href="styles3.css" rel="stylesheet">
             <title>My web page3</title>
 
             
-        </body>
+        
          <nav>
-               <a href="home.html">HOME</a>
-               <a href="menu.html">MENU</a>
-               <a href="admin.html">ADMIN</a>
-               <a href="contact.html">CONTACT</a>
+               <a href="home1.html">HOME</a>
+               <a href="menu1.html">MENU</a>
+               <a href="admin1.html">ADMIN</a>
+               <a href="contact1.html">CONTACT</a>
         </nav>
               <h1>ADMINISTRATION TEAM</h1>
               <div class="admin">
@@ -378,19 +362,17 @@ footer
                 <div class="content">
                     <p><b>"The dedicated team behind every flavor,experience and smile"</b></p>
                 </div>
-                   
               </div>
+        </body>
         <footer>
                 &copy; Deepshika.S - 26008136 (All rights reserved)
-        </footer>
-
-          
+        </footer>     
     </head>
 </html>
+
 6.style3.css
 body
 {
-    margin: 0;
     background-color:F5EBD7;
     padding: 50px;
     font-family: Georgia, serif;
@@ -420,23 +402,19 @@ nav a
     color:white;
     margin: 30px;
     font-size: 18px;
-    text-decoration: none;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
    
 }
 .admin-item
 {
     background-color:EBF2F7;
-    display: inline-block;
+    display:inline-block;
     width: 170px;
-    margin: 20px;
     padding: 10px;
     border-radius: 24px;
     border: 2px solid #800000;
     height: 330px;
     font-size: 13px;
-    
-    vertical-align: top;
     font-family:Verdana, Geneva, Tahoma, sans-serif;
     
 
@@ -464,7 +442,6 @@ footer
     color: white;
     text-align: center;
     padding: 15px;
-    margin-top: 20px;
     position:fixed;
     bottom:0;
     width: 100%;
@@ -472,21 +449,17 @@ footer
     
 }
 7.contact.html
-<!DOCTYPE html>
 <html>
     <head>
         <meta charset="UTF-8">
         <body>
-            <link href="style4.css" rel="stylesheet">
+            <link href="styles4.css" rel="stylesheet">
             <title>My web page4</title>
-
-            
-        </body>
             <nav>
-                <a href="home.html">HOME</a>
-                <a href="menu.html">MENU</a>
-                <a href="admin.html">ADMIN</a>
-                <a href="contact.html">CONTACT</a>
+                <a href="home1.html">HOME</a>
+                <a href="menu1.html">MENU</a>
+                <a href="admin1.html">ADMIN</a>
+                <a href="contact1.html">CONTACT</a>
             </nav>
             <h1>CONTACT US</h1>
             <h2 align="left">Visit us at:</h2>
@@ -522,7 +495,6 @@ footer
                 <br>
                 <p><b>We look forward to serving you!</b></p>
                 <br>
-                <p><b>ご来店ありがとうございました！またお越しくださいませ</b></p>
             </div>
             <footer>
                 &copy; Deepshika.S - 26008136 (All rights reserved)
@@ -533,10 +505,8 @@ footer
 </html>
 8.style4.css
 body
-{
-    margin: 0;
+{ 
     background-color:beige;
-    padding: 50px;
     font-family: Georgia, serif;
     text-align: center;
     
@@ -557,7 +527,6 @@ nav a
     color:white;
     margin: 30px;
     font-size: 18px;
-    text-decoration: none;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
    
 }
@@ -567,7 +536,6 @@ h1
     text-align:center;
     font-size: 34px;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
-    padding: 10px;
 
 }
 p
@@ -592,7 +560,7 @@ h3
     text-align:left;
     font-size: 18px;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
-    padding: 10px;
+
 
 }
 .content
@@ -600,7 +568,6 @@ h3
     background-color:F5EBD7;
     display: inline-block;
     width: 400px;
-    margin: 20px;
     padding: 10px;
     border-radius: 24px;
     border: 2px solid #800000;
@@ -610,8 +577,6 @@ h3
     right: 50px;           
     bottom: 100px;
     top: 180px;
-    
-    vertical-align: top;
     font-family:Verdana, Geneva, Tahoma, sans-serif;
 }
 footer
@@ -620,7 +585,6 @@ footer
     color: white;
     text-align: center;
     padding: 15px;
-    margin-top: 20px;
     position:fixed;
     bottom:0;
     width: 100%;
@@ -630,10 +594,10 @@ footer
 
 
 ## OUTPUT:
-![](<Screenshot (64).png>)
-![alt text](<Screenshot (62).png>)
-![](<Screenshot (63).png>)
-![alt text](<Screenshot (65).png>)
+![](<Screenshot (80).png>)
+![](<Screenshot (81).png>)
+![alt text](<Screenshot (82).png>)
+![alt text](<Screenshot (83).png>)
 
 
 ## RESULT:
