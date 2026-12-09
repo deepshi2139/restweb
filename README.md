@@ -591,11 +591,9 @@ footer
 
 
 ## OUTPUT:
-![](<Screenshot (80).png>)
-![](<Screenshot (81).png>)
-![alt text](<Screenshot (82).png>)
-![alt text](<Screenshot (83).png>)
-
-
+![](<Screenshot (86).png>)
+![alt text](<Screenshot (87).png>)
+![alt text](<Screenshot (88).png>)
+![alt text](<Screenshot (89).png>)
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
